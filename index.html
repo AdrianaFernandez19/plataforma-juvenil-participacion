@@ -1,127 +1,226 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Plataforma Juvenil de Participación</title>
-  <style>
-    /* Reiniciar estilos y configurar variables globales */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
 
-    /* Estilos base del cuerpo */
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      line-height: 1.6;
-      color: #333;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      min-height: 100vh;
-      padding: 20px;
-    }
+<meta charset="UTF-8">
 
-    /* Contenedor principal */
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      background: white;
-      padding: 40px;
-      border-radius: 10px;
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
-    }
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
-    /* Encabezado principal */
-    h1 {
-      color: #667eea;
-      font-size: 2.5em;
-      margin-bottom: 10px;
-      text-align: center;
-      border-bottom: 3px solid #667eea;
-      padding-bottom: 20px;
-    }
+<title>Plataforma Juvenil</title>
 
-    /* Subtítulos */
-    h2 {
-      color: #764ba2;
-      font-size: 1.8em;
-      margin-top: 30px;
-      margin-bottom: 15px;
-      border-left: 5px solid #764ba2;
-      padding-left: 15px;
-    }
+<link rel="stylesheet"
+href="styles.css">
 
-    /* Párrafos */
-    p {
-      font-size: 1em;
-      margin-bottom: 20px;
-      text-align: justify;
-      color: #555;
-    }
-
-    /* Primer párrafo después de h1 - destacado */
-    h1 + p {
-      background: #f0f4ff;
-      padding: 20px;
-      border-radius: 8px;
-      border-left: 4px solid #667eea;
-      margin-bottom: 30px;
-      font-weight: 500;
-      color: #667eea;
-    }
-
-    /* Sección de advertencia */
-    h2:nth-of-type(1) + p {
-      background: #fff3cd;
-      border-left: 4px solid #ffc107;
-      padding: 20px;
-      border-radius: 8px;
-      margin-bottom: 30px;
-      color: #856404;
-    }
-
-    /* Responsive para pantallas pequeñas */
-    @media (max-width: 768px) {
-      .container {
-        padding: 20px;
-      }
-
-      h1 {
-        font-size: 1.8em;
-      }
-
-      h2 {
-        font-size: 1.4em;
-      }
-
-      p {
-        text-align: left;
-      }
-    }
-  </style>
 </head>
+
 <body>
-  <div class="container">
-    <h1>Plataforma Juvenil de Participación</h1>
 
-    <p>
-      Este proyecto es una práctica académica para aprender sobre participación juvenil,
-      transparencia, control ciudadano y trazabilidad.
-    </p>
+<header>
 
-    <h2>Advertencia</h2>
+<h1>
 
-    <p>
-      Este sistema no corresponde a una elección real y no debe usar datos personales reales.
-    </p>
+Plataforma de Participación Ciudadana
 
-    <h2>Clase 26</h2>
+</h1>
 
-    <p>
-      En esta clase iniciamos el repositorio, creamos la rama de trabajo y dejamos la primera
-      evidencia del proyecto en GitHub.
-    </p>
-  </div>
+</header>
+
+<main>
+
+<section>
+
+<h2>
+
+Bienvenidos
+
+</h2>
+
+<p>
+
+Proyecto académico para aprender
+participación digital responsable.
+
+</p>
+
+</section>
+
+
+<section class="seccion-candidatos">
+
+<h2>
+
+Perfiles de participación
+
+</h2>
+
+<p>
+
+Esta sección presenta perfiles
+ficticios creados con fines
+pedagógicos.
+
+No corresponde a una elección real
+y no debe usar datos personales reales.
+
+</p>
+
+<div class="contenedor-candidatos">
+
+<article class="tarjeta-candidato">
+
+<h3>
+
+Perfil Transparencia Juvenil
+
+</h3>
+
+<p>
+
+<strong>Rol:</strong>
+
+Candidato pedagógico
+
+</p>
+
+<p>
+
+<strong>Propuesta:</strong>
+
+Promover información clara,
+participación juvenil y
+trazabilidad en procesos
+comunitarios.
+
+</p>
+
+<p>
+
+<strong>Estado:</strong>
+
+Perfil de práctica académica
+
+</p>
+
+<button
+class="btnPerfil"
+data-perfil=
+"Transparencia Juvenil">
+
+Ver información
+
+</button>
+
+</article>
+
+
+<article class="tarjeta-candidato">
+
+<h3>
+
+Perfil Comunidad Digital
+
+</h3>
+
+<p>
+
+<strong>Rol:</strong>
+
+Candidato pedagógico
+
+</p>
+
+<p>
+
+<strong>Propuesta:</strong>
+
+Fortalecer el uso responsable
+de herramientas digitales para
+organización y comunicación
+comunitaria.
+
+</p>
+
+<p>
+
+<strong>Estado:</strong>
+
+Perfil de práctica académica
+
+</p>
+
+<button
+class="btnPerfil"
+data-perfil=
+"Comunidad Digital">
+
+Ver información
+
+</button>
+
+</article>
+
+
+<article class="tarjeta-candidato">
+
+<h3>
+
+Perfil Derechos y Participación
+
+</h3>
+
+<p>
+
+<strong>Rol:</strong>
+
+Candidato pedagógico
+
+</p>
+
+<p>
+
+<strong>Propuesta:</strong>
+
+Impulsar cuidado de datos,
+respeto por derechos y
+participación informada.
+
+</p>
+
+<p>
+
+<strong>Estado:</strong>
+
+Perfil de práctica académica
+
+</p>
+
+<button
+class="btnPerfil"
+data-perfil=
+"Derechos y Participación">
+
+Ver información
+
+</button>
+
+</article>
+
+</div>
+
+<div
+id="detallePerfil"
+class="detalle-perfil">
+
+</div>
+
+</section>
+
+</main>
+
+<script src="app.js"></script>
+
 </body>
+
 </html>

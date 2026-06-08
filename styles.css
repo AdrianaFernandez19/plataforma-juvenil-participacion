@@ -1,0 +1,89 @@
+
+body{
+
+    font-family:Arial,sans-serif;
+    
+    margin:0;
+    
+    padding:20px;
+    
+    background:#f5f5f5;
+    
+    }
+    
+    header{
+    
+    text-align:center;
+    
+    margin-bottom:30px;
+    
+    }
+    
+    .seccion-candidatos{
+    
+    background:white;
+    
+    padding:20px;
+    
+    border-radius:10px;
+    
+    }
+    
+    .contenedor-candidatos{
+    
+    display:grid;
+    
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    
+    gap:18px;
+    
+    margin-top:20px;
+    
+    }
+    
+    .tarjeta-candidato{
+    
+    border:1px solid #ddd;
+    
+    border-left:5px solid #8A1538;
+    
+    border-radius:10px;
+    
+    padding:18px;
+    
+    background:#fff;
+    
+    }
+    
+    .tarjeta-candidato h3{
+    
+    color:#8A1538;
+    
+    margin-top:0;
+    
+    }
+    
+    .tarjeta-candidato button{
+    
+    margin-top:10px;
+    
+    padding:8px;
+    
+    cursor:pointer;
+    
+    }
+    
+    .detalle-perfil{
+    
+    margin-top:20px;
+    
+    padding:15px;
+    
+    background:#F9EEF3;
+    
+    border-left:5px solid #C2185B;
+    
+    border-radius:8px;
+    
+    }
