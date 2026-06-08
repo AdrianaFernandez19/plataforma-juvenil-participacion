@@ -1,306 +1,167 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-
-<title>Plataforma Juvenil</title>
-
-<link rel="stylesheet"
-href="styles.css">
-
+  <meta charset="UTF-8">
+  <title>Plataforma Juvenil de Participación</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<header>
+  <header>
+    <h1>Plataforma Juvenil de Participación</h1>
+    <p>
+      Proyecto académico para aprender participación juvenil, transparencia,
+      control ciudadano y trazabilidad mediante herramientas digitales.
+    </p>
+  </header>
+
+  <main>
+    
+      <h2>Propósito del proyecto</h2>
+      <section>
+      <p>
+        Esta plataforma se construirá progresivamente como ejercicio pedagógico
+        para comprender cómo la tecnología puede apoyar procesos comunitarios
+        de participación y organización.
+      </p>
+    </section>
+
+    
+      <h2>Advertencia pedagógica</h2>
+      <section>
+      <p>
+        Este proyecto no corresponde a una elección real, no recolecta datos
+        personales reales y no debe utilizarse para hacer acusaciones.
+      </p>
+    </section>
+
+    
+    <section class="seccion-candidatos">
+  <h2>Perfiles de participación</h2>
+
+  <p>
+    Esta sección presenta perfiles ficticios creados con fines pedagógicos.
+    No corresponde a una elección real y no debe usar datos personales reales.
+  </p></section>
+
+  <div class="contenedor-candidatos">
+
+    <article class="tarjeta-candidato">
+      <h3>Sofía Verde</h3>
+      <section>
+      <p><strong>Rol:</strong> Participante juvenil (ejercicio pedagógico)</p>
+      </section>
+      <p>
+        <section>
+        <strong>Propuesta:</strong> Promover jornadas de reciclaje y cuidado de los espacios
+        públicos en la comunidad educativa.
+      </p></section>
+
+      <section>
+      <p><strong>Estado:</strong> Perfil pedagógico en construcción.</p></section>
+      
+      <button class="btnPerfil" data-perfil="Sofía Verde">
+        Ver Informacion
+      </button>
+    </article>
+
+    <article class="tarjeta-candidato">
+      <h3>Mateo Futuro</h3>
+      <section>
+      <p><strong>Rol:</strong> Participante juvenil (ejercicio pedagógico)</p>
+      <p></section>
+
+        <section>
+        <strong>Propuesta:</strong> Impulsar talleres de tecnología y alfabetización digital
+        para estudiantes.
+      </p></section>
+      
+      <section>
+      <p><strong>Estado:</strong> Perfil pedagógico en construcción.</p></section>
+      <button class="btnPerfil" data-perfil="Mateo Futuro">
+      Ver información
+      </button>
+    </article>
+
+    <article class="tarjeta-candidato">
+      <h3>Valeria Horizonte</h3>
+      <section>
+      <p><strong>Rol:</strong> Participante juvenil (ejercicio pedagógico)</p>
+      <p></section>
+        
+        <section><strong>Propuesta:</strong> Fomentar actividades culturales, artísticas y recreativas
+        para fortalecer la convivencia.
+      </p></section>
+
+      <section><p><strong>Estado:</strong> Perfil pedagógico en construcción.</p></section>
+      <button class="btnPerfil" data-perfil="Valeria Horizonte">
+        Ver información
+      </button>
+    </article>
+
+    <article class="tarjeta-candidato">
+      <h3>Daniel Comunidad</h3>
+      <section>
+      <p><strong>Rol:</strong> Participante juvenil (ejercicio pedagógico)</p>
+      <p></section>
+       <section> <strong>Propuesta:</strong> Promover espacios de diálogo entre estudiantes para
+        identificar necesidades y posibles soluciones.
+      </p></section>
+
+      <section><p><strong>Estado:</strong> Perfil pedagógico en construcción.</p></section>
+      <button class="btnPerfil" data-perfil="Daniel Comunidad">
+        Ver información
+      </button>
+    </article>
 
-<h1>
+    <article class="tarjeta-candidato">
+      <h3>Luna Solidaria</h3>
+      <section>
+      <p><strong>Rol:</strong> Participante juvenil (ejercicio pedagógico)</p>
+      <p></section>
 
-Plataforma de Participación Ciudadana
+        <section><strong>Propuesta:</strong> Organizar campañas solidarias de apoyo comunitario y
+        trabajo voluntario.
+      </p></section>
 
-</h1>
+      <section><p><strong>Estado:</strong> Perfil pedagógico en construcción.</p></section>
+      <button class="btnPerfil" data-perfil="Luna Solidaria">
+        Ver información
+      </button>
+    </article>
 
-</header>
+  </div>
+  
+  <div id="detallePerfil" class="detalle-perfil"></div>
+  
 
-<main>
+  <h2>Registrar perfil pedagógico</h2>
+  <section class="formulario-candidato">
+  <p>
+    Registra un perfil ficticio para la práctica académica.
+    No uses nombres reales, cédulas, teléfonos, direcciones ni datos sensibles.
+  </p></section>
 
-<section>
+    <p><input id="nombreCandidato" type="text" placeholder="Nombre ficticio del perfil"></p>
+    <p><input id="rolCandidato" type="text" placeholder="Rol pedagógico"></p>
+    <p><textarea id="propuestaCandidato" rows="3" placeholder="Propuesta breve y responsable"></textarea></p>
 
-<h2>
+  <button id="btnGuardarCandidato" type="button">Guardar perfil</button>
 
-Bienvenidos
+  <p id="mensajeGuardado"></p>
 
-</h2>
 
-<p>
+  <h2>Perfiles guardados</h2>
+  <section class="lista-candidatos">
+  <div id="contenedorCandidatosGuardados"></div>
+  </section>
 
-Proyecto académico para aprender
-participación digital responsable.
+  </main>
 
-</p>
+  <footer>
+    <p>Programadores para la Paz - Módulo 3</p>
+  </footer>
 
-</section>
-
-
-<section class="seccion-candidatos">
-
-<h2>
-
-Perfiles de participación
-
-</h2>
-
-<p>
-
-Esta sección presenta perfiles
-ficticios creados con fines
-pedagógicos.
-
-No corresponde a una elección real
-y no debe usar datos personales reales.
-
-</p>
-
-<div class="contenedor-candidatos">
-
-<article class="tarjeta-candidato">
-
-<h3>
-
-Sofía Verde
-
-</h3>
-
-<p>
-
-<strong>Rol:</strong>
-
-Participante juvenil (ejercicio pedagógico)
-
-</p>
-
-<p>
-
-<strong>Propuesta:</strong>
-
-Promover jornadas de reciclaje y cuidado de los espacios públicos en la comunidad educativa.
-
-</p>
-
-<p>
-
-<strong>Estado:</strong>
-
-Perfil pedagógico en construcción.
-
-</p>
-
-<button
-class="btnPerfil"
-data-perfil=
-"Sofía Verde">
-
-Más información
-
-</button>
-
-</article>
-
-
-<article class="tarjeta-candidato">
-
-<h3>
-
-Mateo Futuro
-
-</h3>
-
-<p>
-
-<strong>Rol:</strong>
-
-Participante juvenil (ejercicio pedagógico)
-
-</p>
-
-<p>
-
-<strong>Propuesta:</strong>
-
-Impulsar talleres de tecnología y alfabetización digital para estudiantes.
-
-</p>
-
-<p>
-
-<strong>Estado:</strong>
-
-Perfil pedagógico en construcción.
-
-</p>
-
-<button
-class="btnPerfil"
-data-perfil=
-"Mateo Futuro">
-
-Más información
-
-</button>
-
-</article>
-
-
-<article class="tarjeta-candidato">
-
-<h3>
-
-Valeria Horizonte
-
-</h3>
-
-<p>
-
-<strong>Rol:</strong>
-
-Participante juvenil (ejercicio pedagógico)
-
-</p>
-
-<p>
-
-<strong>Propuesta:</strong>
-
-Fomentar actividades culturales, artísticas y recreativas para fortalecer la convivencia.
-
-</p>
-
-<p>
-
-<strong>Estado:</strong>
-
-Perfil pedagógico en construcción.
-
-</p>
-
-<button
-class="btnPerfil"
-data-perfil=
-"Valeria Horizonte">
-
-Más información
-
-</button>
-
-</article>
-
-
-<article class="tarjeta-candidato">
-
-<h3>
-
-Daniel Comunidad
-
-</h3>
-
-<p>
-
-<strong>Rol:</strong>
-
-Participante juvenil (ejercicio pedagógico)
-
-</p>
-
-<p>
-
-<strong>Propuesta:</strong>
-
-Promover espacios de diálogo entre estudiantes para identificar necesidades y posibles soluciones.
-
-</p>
-
-<p>
-
-<strong>Estado:</strong>
-
-Perfil pedagógico en construcción.
-
-</p>
-
-<button
-class="btnPerfil"
-data-perfil=
-"Daniel Comunidad">
-
-Más información
-
-</button>
-
-</article>
-
-
-<article class="tarjeta-candidato">
-
-<h3>
-
-Luna Solidaria
-
-</h3>
-
-<p>
-
-<strong>Rol:</strong>
-
-Participante juvenil (ejercicio pedagógico)
-
-</p>
-
-<p>
-
-<strong>Propuesta:</strong>
-
-Organizar campañas solidarias de apoyo comunitario y trabajo voluntario.
-
-</p>
-
-<p>
-
-<strong>Estado:</strong>
-
-Perfil pedagógico en construcción.
-
-</p>
-
-<button
-class="btnPerfil"
-data-perfil=
-"Luna Solidaria">
-
-Más información
-
-</button>
-
-</article>
-
-</div>
-
-<div
-id="detallePerfil"
-class="detalle-perfil">
-
-</div>
-
-</section>
-
-</main>
-
-<script src="app.js"></script>
-
+  <script src="app.js"></script>
 </body>
-
 </html>
