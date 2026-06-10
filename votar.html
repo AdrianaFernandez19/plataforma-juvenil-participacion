@@ -110,49 +110,66 @@
         return;
       }
 
-      const respuesta = await fetch("/api/votos", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          identificacion: identificacion,
-          candidato: candidato
-        })
-      });
+      try {
+        const respuesta = await fetch("/api/votos", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            identificacion: identificacion,
+            candidato: candidato
+          })
+        });
 
-      const resultado = await respuesta.json();
-      mensajeVoto.textContent = resultado.mensaje;
+        if (!respuesta.ok) {
+          const error = await respuesta.json();
+          mensajeVoto.textContent = error.mensaje || "Error al registrar el voto.";
+          return;
+        }
 
-      if (respuesta.ok) {
+        const resultado = await respuesta.json();
+        mensajeVoto.textContent = resultado.mensaje;
+        mensajeVoto.style.color = "green";
+
         document.getElementById("identificacionVotante").value = "";
         candidatoSeleccionado.value = "";
+      } catch (err) {
+        mensajeVoto.textContent = "Error de conexión. ¿El servidor está corriendo?";
+        mensajeVoto.style.color = "red";
+        console.error("Error:", err);
       }
     });
 
     async function cargarVotos() {
-      const respuesta = await fetch("/api/votos");
-      const votos = await respuesta.json();
+      try {
+        const respuesta = await fetch("/api/votos");
+        if (!respuesta.ok) throw new Error("Error del servidor");
+        const votos = await respuesta.json();
 
-      contenedorVotos.innerHTML = "";
+        contenedorVotos.innerHTML = "";
 
-      if (votos.length === 0) {
-        contenedorVotos.innerHTML = "<p>No hay votos registrados todavía.</p>";
-        return;
+        if (votos.length === 0) {
+          contenedorVotos.innerHTML = "<p>No hay votos registrados todavía.</p>";
+          return;
+        }
+
+        votos.forEach(function (voto) {
+          const div = document.createElement("div");
+          div.classList.add("tarjeta-guardada");
+
+          div.innerHTML = `
+            <p><strong>Identificación:</strong> ${voto.identificacion}</p>
+            <p><strong>Candidato:</strong> ${voto.candidato}</p>
+            <p><strong>Fecha:</strong> ${voto.fecha}</p>
+          `;
+
+          contenedorVotos.appendChild(div);
+        });
+      } catch (err) {
+        contenedorVotos.innerHTML = "<p>No se pudieron cargar los votos. ¿El servidor está corriendo?</p>";
+        console.error("Error:", err);
       }
-
-      votos.forEach(function (voto) {
-        const div = document.createElement("div");
-        div.classList.add("tarjeta-guardada");
-
-        div.innerHTML = `
-          <p><strong>Identificación:</strong> ${voto.identificacion}</p>
-          <p><strong>Candidato:</strong> ${voto.candidato}</p>
-          <p><strong>Fecha:</strong> ${voto.fecha}</p>
-        `;
-
-        contenedorVotos.appendChild(div);
-      });
     }
 
     btnCargarVotos.addEventListener("click", cargarVotos);
